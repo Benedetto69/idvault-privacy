@@ -200,195 +200,185 @@
         <header class="header">
             <div class="logo">🛡️</div>
             <h1>Privacy Policy</h1>
-            <p class="subtitle">IdVault - Gestione Sicura Documenti d'Identità</p>
-            <p class="subtitle"><strong>Ultimo aggiornamento:</strong> Febbraio 2026</p>
+            <p class="subtitle">IdVault · Documenti protetti</p>
+            <p class="subtitle"><strong>Ultimo aggiornamento:</strong> 26 novembre 2026 (versione 2.8.2)</p>
         </header>
 
         <div class="highlight-box">
-            <p>🔒 Non raccogliamo nulla. I tuoi dati restano sul tuo dispositivo.</p>
+            <p>🔒 IdVault non ha account e non ha server. I tuoi documenti restano sul dispositivo e noi non li riceviamo mai. L'unica cosa che esce dall'app senza una tua azione sono i dati diagnostici della libreria di Google che legge il testo dei documenti (punto 5).</p>
         </div>
 
         <section class="section">
-            <h2>1. Dati che NON Raccogliamo</h2>
-            <p>IdVault è progettato secondo il principio <strong>"Zero Data Collection"</strong>:</p>
+            <h2>1. Chi siamo e cosa non riceviamo</h2>
+            <p>IdVault è sviluppata da Benedetto Riba. Per IdVault non esiste un nostro server: non riceviamo e non conserviamo i tuoi documenti, le immagini, i numeri, i nomi, i codici fiscali, le scadenze, le ricevute, i dati dei familiari o delle pratiche.</p>
             <ul>
-                <li><strong>NON raccogliamo</strong> il tuo nome, email o informazioni di contatto</li>
-                <li><strong>NON raccogliamo</strong> i tuoi documenti d'identità o le loro immagini</li>
-                <li><strong>NON raccogliamo</strong> numeri di documento, date di scadenza o codici fiscali</li>
-                <li><strong>NON raccogliamo</strong> dati biometrici (Face ID/Touch ID sono gestiti dal sistema operativo)</li>
-                <li><strong>NON raccogliamo</strong> dati di utilizzo, analytics o telemetria</li>
-                <li><strong>NON utilizziamo</strong> cookie o tracker di terze parti</li>
+                <li>Nessun account e nessuna registrazione</li>
+                <li>Nessuna pubblicità e nessun tracciamento fra app e siti</li>
+                <li>Nessun dato biometrico: Face ID e Touch ID sono gestiti da iOS</li>
             </ul>
         </section>
 
         <section class="section">
-            <h2>2. Dove Sono Conservati i Tuoi Dati</h2>
-            <p>Tutti i dati inseriti in IdVault sono conservati <strong>esclusivamente</strong> sul tuo dispositivo:</p>
+            <h2>2. Dove restano i tuoi dati</h2>
+            <p>Tutto quello che inserisci resta sul tuo iPhone o iPad:</p>
             <ul>
-                <li><strong>Documenti e metadati:</strong> Criptati con AES-256 e salvati nello storage sicuro dell'app</li>
-                <li><strong>Immagini dei documenti:</strong> Criptate con AES-256 nella directory privata dell'app</li>
-                <li><strong>Chiavi di crittografia:</strong> Conservate nel Keychain/Keystore del dispositivo</li>
-                <li><strong>Preferenze:</strong> Salvate localmente sul dispositivo</li>
+                <li><strong>Documenti, ricevute, familiari e pratiche:</strong> salvati nel Portachiavi di iOS, che li conserva cifrati.</li>
+                <li><strong>Numero del documento, intestatario, codice fiscale, data di nascita e importo delle ricevute:</strong> l'app li cifra in più con AES-256-GCM prima di salvarli.</li>
+                <li><strong>Immagini dei documenti e delle ricevute:</strong> cifrate con AES-256-GCM prima di essere scritte nella cartella privata dell'app.</li>
+                <li><strong>Chiave di cifratura:</strong> una sola chiave casuale, creata sul dispositivo e salvata nel Portachiavi con l'opzione «solo questo dispositivo». Non va su iCloud e non passa a un altro dispositivo.</li>
+                <li><strong>Foto appena scattate o scelte:</strong> la fotocamera di iOS le scrive per un attimo in un file temporaneo non cifrato. L'app lo cancella appena lo ha letto e svuota la cartella temporanea a ogni avvio.</li>
+                <li><strong>Preferenze e contatori:</strong> promemoria, data dell'ultimo backup, stato degli acquisti, date della richiesta di valutazione, nel Portachiavi.</li>
+                <li><strong>Registro di diagnostica:</strong> fino a 200 eventi (operazione, esito, tipo di errore, ora), senza il contenuto dei documenti. Non viene mai inviato: puoi copiarlo tu dalle Impostazioni se vuoi mandarlo all'assistenza.</li>
             </ul>
-            <p><strong>Nessun dato viene mai trasmesso a server esterni.</strong></p>
+            <p>Se usi il backup di iPhone o di iCloud, iOS vi include anche i dati di IdVault. Immagini e campi cifrati dall'app restano illeggibili, perché la chiave non entra nel backup; gli altri dati sono protetti dalla cifratura di iOS.</p>
         </section>
 
         <section class="section">
-            <h2>3. Crittografia</h2>
-            <p>IdVault utilizza crittografia <strong>AES-256-CBC</strong> (Advanced Encryption Standard):</p>
+            <h2>3. Accesso all'app</h2>
             <ul>
-                <li>Ogni documento è cifrato con una chiave unica</li>
-                <li>Le chiavi sono derivate utilizzando algoritmi sicuri (PBKDF2)</li>
-                <li>Le immagini sono cifrate prima di essere salvate su disco</li>
-                <li>I numeri dei documenti sono cifrati separatamente per doppia protezione</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <h2>4. Autenticazione Biometrica</h2>
-            <p>IdVault utilizza Face ID o Touch ID per l'autenticazione:</p>
-            <ul>
-                <li>I dati biometrici sono gestiti <strong>esclusivamente</strong> dal sistema operativo iOS</li>
-                <li>IdVault <strong>non ha accesso</strong> ai tuoi dati biometrici</li>
-                <li>L'autenticazione viene verificata dal Secure Enclave del dispositivo</li>
-                <li>Nessun dato biometrico è conservato o trasmesso dall'app</li>
+                <li>IdVault si apre con Face ID, Touch ID o il codice del dispositivo, verificati da iOS. L'app riceve solo l'esito.</li>
+                <li>Quando l'app passa in secondo piano, il contenuto viene coperto.</li>
             </ul>
         </section>
 
         <section class="section">
-            <h2>5. Scanner OCR (Funzione Pro)</h2>
-            <p>La funzione di scansione intelligente utilizza Google ML Kit:</p>
+            <h2>4. «Incolla la richiesta»</h2>
+            <p>Quando incolli il messaggio che ti chiede dei documenti, IdVault lo legge sul dispositivo per suggerirti quali documenti servono e la scadenza. Il testo non viene inviato a nessuno, non viene salvato e non entra nel registro di diagnostica.</p>
+        </section>
+
+        <section class="section">
+            <h2>5. Lettura del testo dei documenti (Google ML Kit)</h2>
+            <p>La scansione automatica legge il testo con <strong>Google ML Kit</strong>. Il modello è incluso nell'app e le immagini vengono elaborate sul dispositivo: IdVault non invia a nessuno immagini o testo dei documenti, e Google non li elenca fra i dati che ML Kit raccoglie.</p>
+            <p>Secondo la <a href="https://developers.google.com/ml-kit/ios-data-disclosure" target="_blank" rel="noopener" style="color: var(--accent-green);">dichiarazione di Google</a>, ML Kit invia invece a Google, per diagnostica e statistiche d'uso:</p>
             <ul>
-                <li>L'elaborazione avviene <strong>100% on-device</strong></li>
-                <li><strong>Nessuna immagine o testo</strong> viene inviato ai server di Google</li>
-                <li>Il modello ML è integrato nell'app e funziona offline</li>
-                <li>I file temporanei sono eliminati immediatamente dopo l'elaborazione</li>
+                <li>informazioni sul dispositivo (produttore, modello, versione di iOS, acceleratori disponibili)</li>
+                <li>informazioni sull'app (identificativo e versione)</li>
+                <li>un identificativo legato all'installazione, che secondo Google non serve a identificare una persona o un dispositivo</li>
+                <li>tempi di elaborazione, formato e risoluzione delle immagini, tipo di evento e codici di errore</li>
+            </ul>
+            <p>Le dichiarazioni privacy incluse nella libreria indicano questi dati come non collegati alla tua identità e non usati per il tracciamento. Li gestisce Google: IdVault non li vede.</p>
+            <p>Il lettore di codici QR usato per ricevere un documento (punto 6) usa invece il riconoscimento di Apple, sul dispositivo, e non invia nulla.</p>
+        </section>
+
+        <section class="section">
+            <h2>6. Condivisione temporanea con codice QR (Pro)</h2>
+            <ul>
+                <li>Puoi mostrare a una persona i dati di un documento: titolo, tipo, numero, intestatario, codice fiscale, date e scadenza della condivisione (da 1 ora a 7 giorni). Le immagini non sono incluse.</li>
+                <li>I dati sono cifrati con AES-256-GCM e una frase segreta di 6 parole scelte a caso, e compaiono come codice QR sul tuo schermo. Non passano da internet né da un server.</li>
+                <li>Chi riceve inquadra il codice e scrive la frase: i dati vengono mostrati sul suo dispositivo e non vengono salvati. La scadenza la controlla il dispositivo di chi riceve.</li>
+                <li>Se copi la frase segreta, resta negli appunti finché non copi altro.</li>
             </ul>
         </section>
 
         <section class="section">
-            <h2>6. Backup Criptato</h2>
-            <p>La funzione di backup (Pro) consente di esportare i tuoi dati:</p>
+            <h2>7. Copie da inviare e Invio unico</h2>
             <ul>
-                <li>Il backup è un file <code>.idvault</code> protetto con una Master Password da te scelta</li>
-                <li>La crittografia aggiuntiva AES-256 protegge il file di backup</li>
-                <li>Il file può essere salvato dove preferisci (chiavetta USB, PC, cloud personale)</li>
-                <li><strong>Noi non abbiamo mai accesso</strong> ai tuoi backup</li>
+                <li>L'app prepara un PDF del documento con le parti che scegli oscurate e una filigrana con destinatario, scopo e data.</li>
+                <li>Il PDF non ha password. Viene creato in una cartella temporanea e lo mandi tu, dove scegli, con la condivisione di iOS.</li>
+                <li>Dal tuo dispositivo viene cancellato dopo circa 70 secondi, o subito con il pulsante per eliminarla. La copia inviata resta a chi la riceve.</li>
             </ul>
         </section>
 
         <section class="section">
-            <h2>7. In-App Purchase</h2>
-            <p>Per gli acquisti in-app:</p>
+            <h2>8. Backup cifrato</h2>
             <ul>
-                <li>Le transazioni sono gestite interamente da Apple tramite App Store</li>
-                <li>Non riceviamo né conserviamo dati di pagamento</li>
-                <li>Riceviamo solo la conferma dell'acquisto (senza dati personali)</li>
+                <li>Il backup è un file <code>.idvault</code> che contiene documenti, ricevute, familiari, pratiche e immagini. Lo stato degli acquisti non è incluso.</li>
+                <li>È chiuso con una password che scegli tu (almeno 8 caratteri): AES-256-GCM, con la chiave ricavata dalla password con PBKDF2-HMAC-SHA256 e 210.000 iterazioni.</li>
+                <li>Decidi tu dove salvarlo (app File, chiavetta, computer, il tuo cloud). La copia temporanea sul dispositivo viene cancellata.</li>
+                <li>Senza la password nessuno può aprirlo, nemmeno noi: se la perdi, il backup non si può recuperare.</li>
             </ul>
         </section>
 
         <section class="section">
-            <h2>8. Notifiche</h2>
-            <p>IdVault può inviare notifiche locali per ricordarti le scadenze dei documenti:</p>
+            <h2>9. Promemoria</h2>
             <ul>
-                <li>Le notifiche sono generate <strong>localmente</strong> sul dispositivo</li>
-                <li><strong>Nessun dato</strong> viene inviato a server push esterni</li>
-                <li>Puoi disattivare le notifiche dalle impostazioni del dispositivo</li>
+                <li>I promemoria delle scadenze sono notifiche locali, create sul dispositivo e attive solo se le accendi tu. Non usiamo notifiche push.</li>
+                <li>Per impostazione predefinita non mostrano il nome del documento («Un documento»).</li>
             </ul>
         </section>
 
         <section class="section">
-            <h2>9. Condivisione con Terze Parti</h2>
-            <p><strong>Non condividiamo alcun dato con terze parti.</strong></p>
-            <p>Non esistono:</p>
-            <ul>
-                <li>Partner pubblicitari</li>
-                <li>Analytics di terze parti</li>
-                <li>Social media integration</li>
-                <li>Servizi di tracciamento</li>
-            </ul>
+            <h2>10. Siti esterni</h2>
+            <p>Le indicazioni per il rinnovo possono aprire in Safari i siti ufficiali (prenotazione della carta d'identità, passaporto online, Portale dell'Automobilista, Sistema Tessera Sanitaria). Lì valgono le informative di quei siti; IdVault non invia loro dati.</p>
         </section>
 
         <section class="section">
-            <h2>10. Diritto all'Oblio (GDPR)</h2>
-            <p>IdVault include una funzione "Cancella tutti i dati" che:</p>
+            <h2>11. Acquisti in-app e valutazioni</h2>
             <ul>
-                <li>Elimina permanentemente tutti i documenti</li>
-                <li>Cancella tutte le immagini criptate</li>
-                <li>Rimuove le chiavi di crittografia</li>
-                <li>Ripristina l'app allo stato iniziale</li>
+                <li>Gli acquisti (IdVault Pro mensile o a vita) sono gestiti da Apple. Non riceviamo dati di pagamento né il tuo Apple Account.</li>
+                <li>L'app verifica l'acquisto sul dispositivo, con StoreKit di Apple, e ne conserva nel Portachiavi tipo, scadenza e identificativo della transazione.</li>
+                <li>La richiesta di valutazione la mostra iOS, se e quando lo decide Apple.</li>
             </ul>
-            <p>Poiché non conserviamo dati sui nostri server, non c'è nulla da richiedere: hai il controllo totale.</p>
+            <p>Per i dati che tratta Apple vale l'<a href="https://www.apple.com/it/legal/privacy/" target="_blank" rel="noopener" style="color: var(--accent-green);">informativa privacy di Apple</a>.</p>
         </section>
 
         <section class="section">
-            <h2>11. Riepilogo</h2>
+            <h2>12. Cancellare i dati</h2>
+            <p>Nelle Impostazioni, «Cancella tutti i dati» elimina documenti, ricevute, familiari, pratiche, immagini (sovrascritte prima di essere eliminate), la chiave di cifratura, le preferenze, i promemoria, il registro di diagnostica e i file temporanei. Un acquisto si può sempre ripristinare da Apple.</p>
+            <p>Non conservando i tuoi dati, non abbiamo nulla da consegnarti o da cancellare su richiesta; per qualsiasi domanda puoi comunque scriverci.</p>
+        </section>
+
+        <section class="section">
+            <h2>13. Riepilogo</h2>
             <table>
                 <thead>
                     <tr>
-                        <th>Tipo di Dato</th>
-                        <th>Raccolto?</th>
-                        <th>Conservato?</th>
-                        <th>Condiviso?</th>
+                        <th>Dato</th>
+                        <th>Dove resta</th>
+                        <th>Chi lo riceve</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Nome/Email</td>
-                        <td class="no">❌ No</td>
-                        <td class="no">❌ No</td>
-                        <td class="no">❌ No</td>
+                        <td>Documenti, immagini, ricevute, familiari, pratiche</td>
+                        <td class="local">Sul dispositivo, cifrati</td>
+                        <td class="local">Nessuno, finché non condividi tu</td>
                     </tr>
                     <tr>
-                        <td>Documenti</td>
-                        <td class="no">❌ No</td>
-                        <td class="local">✅ Solo locale</td>
-                        <td class="no">❌ No</td>
+                        <td>Backup <code>.idvault</code></td>
+                        <td class="local">Dove lo salvi tu</td>
+                        <td class="local">Nessuno senza la tua password</td>
                     </tr>
                     <tr>
-                        <td>Immagini</td>
-                        <td class="no">❌ No</td>
-                        <td class="local">✅ Solo locale</td>
-                        <td class="no">❌ No</td>
+                        <td>Testo incollato da una richiesta</td>
+                        <td class="local">Non viene salvato</td>
+                        <td class="local">Nessuno</td>
                     </tr>
                     <tr>
-                        <td>Biometria</td>
-                        <td class="no">❌ No</td>
-                        <td class="no">❌ No</td>
-                        <td class="no">❌ No</td>
+                        <td>Dati biometrici</td>
+                        <td class="local">Solo in iOS</td>
+                        <td class="local">Nessuno</td>
                     </tr>
                     <tr>
-                        <td>Analytics</td>
-                        <td class="no">❌ No</td>
-                        <td class="no">❌ No</td>
-                        <td class="no">❌ No</td>
+                        <td>Dati diagnostici di ML Kit</td>
+                        <td>Inviati da ML Kit</td>
+                        <td>Google, non collegati alla tua identità</td>
                     </tr>
                     <tr>
                         <td>Pagamenti</td>
-                        <td class="no">❌ No</td>
-                        <td class="no">❌ No</td>
-                        <td class="no">❌ No</td>
+                        <td>Gestiti da Apple</td>
+                        <td>Apple</td>
                     </tr>
                 </tbody>
             </table>
         </section>
 
         <section class="section">
-            <h2>12. Contatti</h2>
-            <p>Per domande sulla privacy:</p>
-            <p><strong>Email:</strong> support@benedettoriba.com</p>
+            <h2>14. Modifiche</h2>
+            <p>Se una nuova versione dell'app cambia il modo in cui tratta i dati, aggiorniamo questa pagina e la data in alto.</p>
+        </section>
+
+        <section class="section">
+            <h2>15. Contatti</h2>
+            <p><strong>Email:</strong> <a href="mailto:support@benedettoriba.com" style="color: var(--accent-green);">support@benedettoriba.com</a></p>
             <p><strong>Sviluppatore:</strong> Benedetto Riba</p>
             <p><strong>Sede:</strong> Italia</p>
         </section>
 
-        <div class="highlight-box">
-            <p>IdVault: I tuoi documenti. La tua privacy. Punto.</p>
-        </div>
-
         <footer class="footer">
-            <p><span class="badge">AES-256</span><span class="badge">Zero Cloud</span><span class="badge">GDPR Compliant</span></p>
-            <p style="margin-top: 15px;">Questa Privacy Policy è efficace a partire da Febbraio 2026.</p>
-            <p>&copy; 2026 IdVault. Tutti i diritti riservati.</p>
+            <p><span class="badge">AES-256</span><span class="badge">Nessun account</span><span class="badge">Nessun server</span></p>
+            <p style="margin-top: 15px;">Questa informativa vale dal 26 novembre 2026.</p>
+            <p>&copy; 2026 Benedetto Riba</p>
         </footer>
     </div>
 </body>
