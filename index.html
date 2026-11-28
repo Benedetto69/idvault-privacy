@@ -201,11 +201,11 @@
             <div class="logo">🛡️</div>
             <h1>Privacy Policy</h1>
             <p class="subtitle">IdVault · Documenti protetti</p>
-            <p class="subtitle"><strong>Ultimo aggiornamento:</strong> 26 novembre 2026 (versione 2.8.2)</p>
+            <p class="subtitle"><strong>Ultimo aggiornamento:</strong> 28 novembre 2026 (versione 2.8.5)</p>
         </header>
 
         <div class="highlight-box">
-            <p>🔒 IdVault non ha account e non ha server. I tuoi documenti restano sul dispositivo e noi non li riceviamo mai. L'unica cosa che esce dall'app senza una tua azione sono i dati diagnostici della libreria di Google che legge il testo dei documenti (punto 5).</p>
+            <p>🔒 IdVault non ha account e non ha server. I tuoi documenti restano sul dispositivo e noi non li riceviamo mai. Dalla versione 2.8.5 lo scanner e la lettura del testo sono quelli di Apple, sul telefono: nessun dato esce dall'app senza una tua azione.</p>
         </div>
 
         <section class="section">
@@ -213,7 +213,7 @@
             <p>IdVault è sviluppata da Benedetto Riba. Per IdVault non esiste un nostro server: non riceviamo e non conserviamo i tuoi documenti, le immagini, i numeri, i nomi, i codici fiscali, le scadenze, le ricevute, i dati dei familiari o delle pratiche.</p>
             <ul>
                 <li>Nessun account e nessuna registrazione</li>
-                <li>Nessuna pubblicità e nessun tracciamento fra app e siti</li>
+                <li>Nessuna pubblicità, nessun servizio di analisi e nessun tracciamento fra app e siti</li>
                 <li>Nessun dato biometrico: Face ID e Touch ID sono gestiti da iOS</li>
             </ul>
         </section>
@@ -226,8 +226,9 @@
                 <li><strong>Numero del documento, intestatario, codice fiscale, data di nascita e importo delle ricevute:</strong> l'app li cifra in più con AES-256-GCM prima di salvarli.</li>
                 <li><strong>Immagini dei documenti e delle ricevute:</strong> cifrate con AES-256-GCM prima di essere scritte nella cartella privata dell'app.</li>
                 <li><strong>Chiave di cifratura:</strong> una sola chiave casuale, creata sul dispositivo e salvata nel Portachiavi con l'opzione «solo questo dispositivo». Non va su iCloud e non passa a un altro dispositivo.</li>
+                <li><strong>Pagine acquisite con lo scanner:</strong> lo scanner di Apple le passa all'app in memoria; l'app le scrive solo cifrate, quando salvi.</li>
                 <li><strong>Foto appena scattate o scelte:</strong> la fotocamera di iOS le scrive per un attimo in un file temporaneo non cifrato. L'app lo cancella appena lo ha letto e svuota la cartella temporanea a ogni avvio.</li>
-                <li><strong>Preferenze e contatori:</strong> promemoria, data dell'ultimo backup, stato degli acquisti, date della richiesta di valutazione, nel Portachiavi.</li>
+                <li><strong>Preferenze e contatori:</strong> promemoria, data dell'ultimo backup, stato degli acquisti, uso della lettura automatica gratuita, date della richiesta di valutazione, nel Portachiavi.</li>
                 <li><strong>Registro di diagnostica:</strong> fino a 200 eventi (operazione, esito, tipo di errore, ora), senza il contenuto dei documenti. Non viene mai inviato: puoi copiarlo tu dalle Impostazioni se vuoi mandarlo all'assistenza.</li>
             </ul>
             <p>Se usi il backup di iPhone o di iCloud, iOS vi include anche i dati di IdVault. Immagini e campi cifrati dall'app restano illeggibili, perché la chiave non entra nel backup; gli altri dati sono protetti dalla cifratura di iOS.</p>
@@ -247,16 +248,10 @@
         </section>
 
         <section class="section">
-            <h2>5. Lettura del testo dei documenti (Google ML Kit)</h2>
-            <p>La scansione automatica legge il testo con <strong>Google ML Kit</strong>. Il modello è incluso nell'app e le immagini vengono elaborate sul dispositivo: IdVault non invia a nessuno immagini o testo dei documenti, e Google non li elenca fra i dati che ML Kit raccoglie.</p>
-            <p>Secondo la <a href="https://developers.google.com/ml-kit/ios-data-disclosure" target="_blank" rel="noopener" style="color: var(--accent-green);">dichiarazione di Google</a>, ML Kit invia invece a Google, per diagnostica e statistiche d'uso:</p>
-            <ul>
-                <li>informazioni sul dispositivo (produttore, modello, versione di iOS, acceleratori disponibili)</li>
-                <li>informazioni sull'app (identificativo e versione)</li>
-                <li>un identificativo legato all'installazione, che secondo Google non serve a identificare una persona o un dispositivo</li>
-                <li>tempi di elaborazione, formato e risoluzione delle immagini, tipo di evento e codici di errore</li>
-            </ul>
-            <p>Le dichiarazioni privacy incluse nella libreria indicano questi dati come non collegati alla tua identità e non usati per il tracciamento. Li gestisce Google: IdVault non li vede.</p>
+            <h2>5. Scanner e lettura del testo dei documenti</h2>
+            <p>«Scansiona documento» apre lo <strong>scanner di documenti di Apple</strong> (VisionKit), che raddrizza e ritaglia le pagine sul dispositivo. Lo scanner è gratuito per tutti.</p>
+            <p>La lettura automatica dei dati (numero, date, codice fiscale) usa il <strong>riconoscimento del testo di Apple</strong> (Vision), anch'esso sul dispositivo. È una funzione di IdVault Pro; la prima lettura è gratuita. Immagini e testo letto non escono dal telefono: non vengono inviati né a noi né ad altri. Controlla sempre i campi evidenziati prima di salvare.</p>
+            <p>Le versioni precedenti alla 2.8.5 leggevano il testo con Google ML Kit, che inviava a Google dati diagnostici non collegati alla tua identità. Dalla 2.8.5 ML Kit non è più nell'app: se hai una versione precedente, aggiorna IdVault.</p>
             <p>Il lettore di codici QR usato per ricevere un documento (punto 6) usa invece il riconoscimento di Apple, sul dispositivo, e non invia nulla.</p>
         </section>
 
@@ -350,9 +345,9 @@
                         <td class="local">Nessuno</td>
                     </tr>
                     <tr>
-                        <td>Dati diagnostici di ML Kit</td>
-                        <td>Inviati da ML Kit</td>
-                        <td>Google, non collegati alla tua identità</td>
+                        <td>Pagine scansionate e testo letto</td>
+                        <td class="local">Sul dispositivo</td>
+                        <td class="local">Nessuno</td>
                     </tr>
                     <tr>
                         <td>Pagamenti</td>
@@ -377,7 +372,7 @@
 
         <footer class="footer">
             <p><span class="badge">AES-256</span><span class="badge">Nessun account</span><span class="badge">Nessun server</span></p>
-            <p style="margin-top: 15px;">Questa informativa vale dal 26 novembre 2026.</p>
+            <p style="margin-top: 15px;">Questa informativa vale dal 28 novembre 2026.</p>
             <p>&copy; 2026 Benedetto Riba</p>
         </footer>
     </div>
